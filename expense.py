@@ -14,3 +14,9 @@ if total > budget:
     print("Warning: Budget exceeded!")
 else:
     print("You are within your budget.")
+    remaining = budget - total
+
+if remaining >= 0:
+    print("Remaining Budget: PKR", remaining)
+else:
+    print("Overspent Amount: PKR", abs(remaining))
