@@ -8,3 +8,9 @@ other = float(input("Enter other expense: "))
 total = food + transport + other
 
 print("Total Expenses: PKR", total)
+budget = float(input("Enter your budget: "))
+
+if total > budget:
+    print("Warning: Budget exceeded!")
+else:
+    print("You are within your budget.")
